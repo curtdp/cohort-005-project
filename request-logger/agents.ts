@@ -552,8 +552,8 @@ const AGENTS: AgentEntry[] = [
             body: [
               "{",
               '  "$schema": "https://opencode.ai/config.json",',
-              '  "model": "anthropic/claude-sonnet-4-5",',
-              '  "small_model": "anthropic/claude-sonnet-4-5",',
+              '  "model": "anthropic/claude-sonnet-5-6",',
+              '  "small_model": "anthropic/claude-sonnet-5-6",',
               '  "provider": {',
               '    "anthropic": {',
               '      "options": {',
